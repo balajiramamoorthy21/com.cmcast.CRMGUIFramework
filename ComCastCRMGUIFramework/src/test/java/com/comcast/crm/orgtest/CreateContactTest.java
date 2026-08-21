@@ -62,7 +62,7 @@ public class CreateContactTest {
         
         driver.findElement(By.name("lastname")).sendKeys(lastName);
         driver.findElement(By.xpath("//input[@title='Save [Alt+S]']")).click();
-    
+     
         
         
       //verify header Phone number info expected result
